@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hotel Management</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+/* Header */
+
+header{
+background:#2c3e50;
+color:white;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+margin:0;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+nav a:hover{
+color:yellow;
+}
+
+/* Banner */
+
+.banner{
+background:url("hotel.jpg");
+height:300px;
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+font-size:40px;
+font-weight:bold;
+}
+
+/* Rooms */
+
+.container{
+padding:40px;
+}
+
+.rooms{
+display:flex;
+gap:20px;
+}
+
+.room{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+text-align:center;
+}
+
+.room img{
+width:100%;
+border-radius:10px;
+}
+
+button{
+background:green;
+color:white;
+padding:10px 20px;
+border:none;
+margin-top:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:darkgreen;
+}
+
+/* Booking Form */
+
+form{
+background:white;
+padding:20px;
+margin-top:40px;
+border-radius:10px;
+box-shadow:0px 0px 10px gray;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Hotel Paradise</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="rooms.html">Rooms</a>
+
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<div class="banner">
+Welcome To Our Hotel
+</div>
+
+<div class="container">
+
+<h2>Our Rooms</h2>
+
+<div class="rooms">
+
+<div class="room">
+<img src="WhatsApp Image 2026-03-09 at 11.01.03 PM.jpeg">
+<h3>Single Room</h3>
+<p>Price: ₹1000</p>
+<button>Book Now</button>
+</div>
+
+<div class="room">
+<img src="WhatsApp Image 2026-03-09 at 11.01.05 PM.jpeg">
+<h3>Double Room</h3>
+<p>Price: ₹2000</p>
+<button>Book Now</button>
+</div>
+
+<div class="room">
+<img src="WhatsApp Image 2026-03-09 at 11.01.35 PM.jpeg">
+<h3>Luxury Room</h3>
+<p>Price: ₹4000</p>
+<button>Book Now</button>
+</div>
+
+</div>
+
+
+<h2>Room Booking</h2>
+
+<form>
+
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+
+<label>Email</label>
+<input type="email" placeholder="Enter email">
+
+<label>Room Type</label>
+<select>
+<option>Single Room</option>
+<option>Double Room</option>
+<option>Luxury Room</option>
+</select>
+
+<label>Check In Date</label>
+<input type="date">
+
+<label>Check Out Date</label>
+<input type="date">
+
+<button type="submit">Book Room</button>
+
+</form>
+
+</div>
+
+<footer>
+<p>© 2026 Hotel Paradise | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
